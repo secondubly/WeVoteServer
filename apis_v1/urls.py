@@ -295,6 +295,8 @@ urlpatterns = [
                           name='politicianRetrieveView'),
                   re_path(r'^politicianRetrieveAsOwner/', views_politician.politician_retrieve_as_owner_view,
                           name='politicianRetrieveAsOwnerView'),
+                  re_path(r'^politicianRetrieve/', views_politician.politician_supporter_save_view,
+                          name='politicianSupporterSaveView'),
                   re_path(r'^politicianSave/', views_politician.politician_save_view, name='politicianSaveView'),
                   re_path(r'^politiciansManagedRetrieve/', views_politician.politicians_managed_retrieve_view,
                           name='politiciansManagedRetrieveView'),
